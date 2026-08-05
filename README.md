@@ -60,7 +60,7 @@ Assembly Language project demonstrating cache memory concepts.
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/aleehafarooq
-- LinkedIn: *(Coming Soon)*
+- LinkedIn: https://www.linkedin.com/in/aleehafarooq
 
 ---
 
